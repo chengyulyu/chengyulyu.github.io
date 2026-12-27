@@ -11,7 +11,7 @@
     $('.filters')?.setAttribute('aria-label',zh()?'筛选投稿论文':'Filter submissions');
     $('#figure-open').setAttribute('aria-label',zh()?'放大 VERPO 示意图':'Enlarge VERPO figure');
     $$('[data-close]').forEach(b=>b.setAttribute('aria-label',zh()?'关闭':'Close'));
-    document.title=zh()?'闾诚宇 · Chengyu Lyu | 同济大学':'Chengyu Lyu · 闾诚宇 | Tongji University';
+    document.title=zh()?'闾诚宇 · Chengyu Lyu - Homepage':'Chengyu Lyu · 闾诚宇 - Homepage';
   }
   const menu=$('#menu'),nav=$('#nav');
   function toggle(on){menu.setAttribute('aria-expanded',String(on));nav.classList.toggle('open',on)}
